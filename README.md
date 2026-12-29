@@ -14,6 +14,12 @@ MCP endpoint: `https://shirli.berma.ai/mcp`
 
 Run `gemini extensions install https://github.com/YanivBer1/shirli-plugin`. Review the manifest before accepting. Use `/mcp auth shirli` to sign in. The remote server supports OAuth with PKCE. Review the permissions and select the chat options you need. A summary never needs the pause permission. The extension has no local executable. Gemini CLI availability is separate from the Gemini app and Search.
 
+## Kiro
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=shirli&config=%7B%22url%22%3A%22https%3A%2F%2Fshirli.berma.ai%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
+Open the link in Kiro and review the remote server URL. No tools are preapproved. Sign in to Shirli and select the permissions you want to grant.
+
 ## Try it
 
 - מי כתב אתמול בלילה ומה מחכה לתשובה?
