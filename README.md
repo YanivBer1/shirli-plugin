@@ -1,14 +1,18 @@
-# Shirli for Claude
+# Shirli for Claude and Gemini CLI
 
 Review customer chats, calls, leads and appointments. Draft replies, pause automation or plan an approved call in Hebrew.
 
-An active Shirli business account in Israel is required. No personal model API key is needed to use these tools from Claude. The Claude plan and Shirli service terms apply. Calls use the business’s minutes. Connecting an assistant does not activate automatic customer replies. Manage messaging channels in Shirli Chat.
+An active Shirli business account in Israel is required. No personal model API key is needed to use these tools from a compatible assistant. Your assistant plan and Shirli service terms apply. Calls use the business’s minutes. Connecting an assistant does not activate automatic customer replies. Manage messaging channels in Shirli Chat.
 
 ## Connect
 
 This repository contains the public connector package. Directory availability depends on the platform. In a compatible plugin host, select Shirli, sign in on the service website and review the requested permissions. Connect once per workspace.
 
 MCP endpoint: `https://shirli.berma.ai/mcp`
+
+## Gemini CLI
+
+Run `gemini extensions install https://github.com/YanivBer1/shirli-plugin`. Review the manifest before accepting. Use `/mcp auth shirli` to sign in. The remote server supports OAuth with PKCE. Review the permissions and select the chat options you need. A summary never needs the pause permission. The extension has no local executable. Gemini CLI availability is separate from the Gemini app and Search.
 
 ## Try it
 

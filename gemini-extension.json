@@ -1,0 +1,24 @@
+{
+  "name": "shirli-plugin",
+  "version": "1.0.1",
+  "description": "Review business chats, calls, leads and bookings with Shirli. Draft replies or plan a call for your approval.",
+  "mcpServers": {
+    "shirli": {
+      "httpUrl": "https://shirli.berma.ai/mcp",
+      "oauth": {
+        "enabled": true,
+        "scopes": [
+          "calls:read",
+          "leads:read",
+          "appointments:read",
+          "errands:read",
+          "leads:write",
+          "errands:write",
+          "chats:read",
+          "chats:messages",
+          "chats:pause"
+        ]
+      }
+    }
+  }
+}
