@@ -12,6 +12,12 @@ An active Shirli business account in Israel is required. No personal model API k
 
 For chat, start with inbox access. Reading message content and pausing automatic replies are separate permissions. You can draft a reply in Claude and send it yourself from Shirli. Each channel requires an active plan for that business.
 
+## Return to your assistant after signing in
+
+Use the browser that opened when you chose Connect. Check the signed-in account, select the business, review the requested permissions and approve the connection. To switch accounts, choose **Sign out and use another Shirli account** on the consent screen. If your phone stays on the confirmation page, use the return link there. If the request has expired, start again from Connect in your assistant.
+
+אם מוצג חשבון אחר, לחצו על **לצאת ולהיכנס לחשבון שירלי אחר**. בחרו את העסק ואשרו את ההרשאות הרצויות. אם הדפדפן לא חוזר לעוזר, לחצו על הקישור במסך האישור. אם הבקשה פגה, התחילו חיבור חדש מתוך העוזר.
+
 ## Connect from another compatible assistant
 
 This repository contains the public connector package. Directory availability depends on the platform. In a compatible plugin host, select Shirli, sign in on the service website and review the requested permissions. Connect once per workspace.
@@ -41,4 +47,8 @@ Open the link in Kiro and review the remote server URL. No tools are preapproved
 
 The plugin contains instructions and a remote server reference. It includes no local executables or credentials. Requests go to the connected service. Disconnect through your assistant’s connector settings to stop access.
 
-[Product](https://shirli.berma.ai/en/integrations/assistants) · [Privacy](https://shirli.berma.ai/privacy/) · [Support](mailto:admin@berma.ai)
+## Support
+
+Email [admin@berma.ai](mailto:admin@berma.ai) with the name of your assistant and the step where you got stuck. Keep customer details, sign-in codes and private links out of your message.
+
+[Terms](https://shirli.berma.ai/terms) · [Product](https://shirli.berma.ai/en/integrations/assistants) · [Privacy](https://shirli.berma.ai/privacy/) · [Support](mailto:admin@berma.ai)

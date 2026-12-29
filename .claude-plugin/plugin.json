@@ -8,5 +8,20 @@
   },
   "homepage": "https://shirli.berma.ai/en/integrations/assistants",
   "privacyPolicyUrl": "https://shirli.berma.ai/privacy/",
-  "icon": "./.claude-plugin/icon.png"
+  "icon": "./.claude-plugin/icon.png",
+  "displayName": "Shirli",
+  "license": "MIT",
+  "repository": "https://github.com/YanivBer1/shirli-plugin",
+  "keywords": [
+    "customer-support",
+    "appointments",
+    "inbox",
+    "Hebrew",
+    "WhatsApp",
+    "Instagram",
+    "Messenger"
+  ],
+  "documentationUrl": "https://shirli.berma.ai/en/integrations/assistants",
+  "termsOfServiceUrl": "https://shirli.berma.ai/terms",
+  "supportUrl": "https://github.com/YanivBer1/shirli-plugin#support"
 }
