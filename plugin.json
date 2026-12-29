@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "shirli",
+  "version": "1.0.2",
+  "description": "Review business calls, leads, bookings and authorized chat threads in Copilot. Draft replies for human review or plan one approved call in Israel using a paid Shirli workspace.",
+  "author": {
+    "name": "BERMA AI TECHNOLOGIES LTD"
+  },
+  "homepage": "https://shirli.berma.ai/en/integrations/assistants",
+  "repository": "https://github.com/YanivBer1/shirli-plugin",
+  "license": "MIT",
+  "keywords": ["mcp", "customer-support", "inbox", "appointments", "hebrew"]
+}
