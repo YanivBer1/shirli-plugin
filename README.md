@@ -4,7 +4,15 @@ Review customer chats, calls, leads and appointments. Draft replies, pause autom
 
 An active Shirli business account in Israel is required. No personal model API key is needed to use these tools from a compatible assistant. Your assistant plan and Shirli service terms apply. Calls use the business’s minutes. Connecting an assistant does not activate automatic customer replies. Manage messaging channels in Shirli Chat.
 
-## Connect
+## Claude
+
+[Open Shirli in the Claude directory](https://claude.ai/directory/connectors/shirli). Look for **Community** and **BERMA AI TECHNOLOGIES LTD**. Add Shirli, sign in to your business and choose which actions to allow. Your organization may require administrator approval.
+
+[שירלי במדריך של Claude](https://claude.ai/directory/connectors/shirli) · בחרו את העסק ואשרו את ההרשאות הרצויות. אפשר להתחיל בשאלה ״מי מחכה לתשובה?״
+
+For chat, start with inbox access. Reading message content and pausing automatic replies are separate permissions. You can draft a reply in Claude and send it yourself from Shirli. Each channel requires an active plan for that business.
+
+## Connect from another compatible assistant
 
 This repository contains the public connector package. Directory availability depends on the platform. In a compatible plugin host, select Shirli, sign in on the service website and review the requested permissions. Connect once per workspace.
 
