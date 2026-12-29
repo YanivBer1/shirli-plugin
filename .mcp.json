@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "shirli": {
+      "type": "http",
+      "url": "https://shirli.berma.ai/mcp"
+    }
+  }
+}

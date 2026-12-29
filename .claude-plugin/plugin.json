@@ -1,0 +1,12 @@
+{
+  "name": "shirli",
+  "version": "1.0.0",
+  "description": "Review customer chats, calls, leads and appointments. Draft replies, pause automation or plan an approved call in Hebrew.",
+  "author": {
+    "name": "BERMA AI TECHNOLOGIES LTD",
+    "email": "admin@berma.ai"
+  },
+  "homepage": "https://shirli.berma.ai/en/integrations/assistants",
+  "privacyPolicyUrl": "https://shirli.berma.ai/privacy/",
+  "icon": "./.claude-plugin/icon.png"
+}
